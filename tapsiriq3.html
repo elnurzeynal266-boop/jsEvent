@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Tapşırıq 3 - Pizza Sifarişi</title>
+</head>
+<style>
+    .body {
+background: linear-gradient(100deg,rgb(133, 224, 247),rgb(97, 87, 245));
+}
+h1{
+display: flex;
+justify-content: center;
+color: rgb(59, 19, 92);
+}
+</style>
+<body class="body">
+    <h1 class="h1">js Task3 Ölçü seçimi ilə qiymət</h1>
+
+    <select id="olchu">
+        <option value="">Ölçü seçin</option>
+        <option value="8">Kiçik — 8 AZN</option>
+        <option value="12">Orta — 12 AZN</option>
+        <option value="16">Böyük — 16 AZN</option>
+    </select>
+
+    <p id="qiymet"></p>
+    <button onclick="odenildi()" class="odenildi">ödəniş et</button>
+
+    <script src="task3.js"></script>
+</body>
+</html>

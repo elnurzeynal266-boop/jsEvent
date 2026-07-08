@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Tapşırıq 5 - Rəngli Kartlar</title>
+    <style>
+           .body {
+background: linear-gradient(100deg,rgb(133, 224, 247),rgb(97, 87, 245));
+}
+h1{
+display: flex;
+justify-content: center;
+color: rgb(59, 19, 92);
+}
+        #qalereya {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .kart {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            cursor: pointer;
+            user-select: none;
+        }
+    </style>
+</head>
+<body class="body">
+    <h1 class="h1">js Task5 Rəngli kartlar qalereyası</h1>
+
+    <button id="btn-kart-yarat">Kart yarat</button>
+    <div id="qalereya"></div>
+
+    <script src="task5.js"></script>
+</body>
+</html>
